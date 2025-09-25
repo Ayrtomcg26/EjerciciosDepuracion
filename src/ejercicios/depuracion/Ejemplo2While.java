@@ -5,6 +5,13 @@ package ejercicios.depuracion;
  */
 import java.util.*;
 public class Ejemplo2While {
+    
+    pubilc static int perdirNumero(){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Introduce un numero;");
+        return sc.nextInt();
+    }
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n, contador = 0;
