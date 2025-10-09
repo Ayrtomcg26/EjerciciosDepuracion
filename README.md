@@ -25,3 +25,5 @@ Los paquetes principales son: Cada paquete contiene uno o más archivos de Java 
 ```bash
 
 git clone https://github.com/usuario/EjerciciosDepuracion.
+
+## Actualizado desde GITHUB
